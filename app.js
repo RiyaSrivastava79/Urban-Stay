@@ -21,10 +21,10 @@ const LocalStrategy = require("passport-local");
 const User = require("./models/user.js");
 const port = process.env.PORT || 8080;
 
-// Use ATLAS_URL if NODE_ENV is production, otherwise use local dburl
+// Use ATLAS_URL for production, otherwise use local dburl
 const dbUrl = process.env.NODE_ENV === "production" 
   ? process.env.ATLAS_URL 
-  : process.env.dburl;
+  : (process.env.dburl || process.env.ATLAS_URL);
 
 console.log("Database URL:", dbUrl);
 console.log("Environment:", process.env.NODE_ENV || "development");
