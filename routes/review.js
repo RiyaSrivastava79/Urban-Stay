@@ -8,7 +8,7 @@ const Listing = require("../models/listing.js");
 const Review = require("../models/review.js");
 const { isLoggedIn, isReviewAuthor } = require("../middleware.js");
 
-const reviewController = require("../controller/reviews.js");
+const reviewController = require("../Controller/reviews.js");
 
 const validateReview = (req, res, next) => {
   let { error } = reviewSchema.validate(req.body);

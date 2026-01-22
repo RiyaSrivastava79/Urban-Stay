@@ -5,7 +5,7 @@ const wrapAsync = require("../utils/wrapAsync");
 const flash = require("connect-flash");
 const passport = require("passport");
 const {saveRedirectUrl} = require("../middleware.js");
-const userController = require("../controller/user.js");
+const userController = require("../Controller/user.js");
 
 router
 .route("/signup")
